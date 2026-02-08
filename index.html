@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine Card</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: 'Arial', sans-serif;
+            background-image:radial-gradient( rgb(252, 230, 230), #fdb6be , rgb(249, 89, 89));
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        #para {
+            font-size: clamp(24px, 6vw, 45px);
+            font-family: 'Times New Roman', Times, serif;
+            color: #c90025;
+            text-align: center;
+            line-height: 1.3;
+            margin-bottom: 40px; 
+            text-shadow: 2px 2px 4px rgba(255, 77, 109, 0.2);
+        }
+
+              #para2 {
+            font-size: x-large ; 
+            font-family: 'Times New Roman', Times, serif;
+            color: #c90025;
+            text-align: center;
+            line-height: 1.3;
+            margin-bottom: 40px; 
+            text-shadow: 2px 2px 4px rgba(255, 77, 109, 0.2);
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+            width: 95%;
+            max-width: 500px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        h2 {
+            color: #ff4d6d;
+            margin-bottom: 25px;
+            font-size: 22px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap; /* Helps buttons stack on very small screens */
+        }
+
+        button {
+            padding: 12px 18px;
+            border: none;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.3s;
+            /* Apply the pink highlight style to ALL buttons by default */
+            background: #ff4d6d;
+            color: white;
+        }
+
+        button:hover {
+            background: #ff3355;
+            transform: scale(1.05);
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        #message {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #ff002f;
+            min-height: 1.5em;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p id="para">
+        <b>okay so starting from the start <br>hey NISTA my cutu little baby<br></p>
+       <p id="para2"> Oh my pretty lady <br> 
+        Oh my jaane bahar<br>
+        Oh my cutu little pie<br>
+        Oh my pretty pretty bubbles</b></p>
+        <p id="para2">kneeling down bowing my head aapkko charno m malkin </p>
+    
+
+    <div class="card">
+        <h2>Will you be my Valentine? 💖<br><br>
+        please please maan jaaaooooo haaannnn krdoooooooooo jaane jaanaaa</h2>
+
+        <div class="buttons">
+            <button id="yes" onclick="sayYes()">Yes</button>
+            <button id="no" onclick="sayNo()">obviously yes</button>
+            <button id="ok" onclick="sayok()">chata marungi teri hi toh hu</button>
+        </div>
+
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function sayYes() {
+            document.getElementById("message").innerHTML = 
+            "no beba yarr side wala option";
+        }
+
+        function sayNo() {
+            document.getElementById("message").innerHTML = 
+            "hahahaha good choice! but third one i'll prefer";
+        }
+
+        function sayok() {
+            document.getElementById("message").innerHTML = 
+            "awwwwwwwwwww byaah krlo na firrr";
+        }
+    </script>
+<p id="para2">p.s. video call krna na bhulna after answering </p>
+</body>
+</html>
